@@ -47,14 +47,19 @@ Python • JavaScript • SQL • C++
 
 ## 🕹️ Pac-Man Contribution Maze
 
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/MohammadRezaL/MohammadRezaL/output/pacman-contribution-graph-dark.svg">
+  
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/MohammadRezaL/MohammadRezaL/output/pacman-contribution-graph.svg">
 
-  <img
-    alt="Pac-Man Contribution Graph"
-    src="https://raw.githubusercontent.com/MohammadRezaL/MohammadRezaL/output/pacman-contribution-graph.svg">
+
+  <img src="https://raw.githubusercontent.com/MohammadRezaL/MohammadRezaL/output/pacman-contribution-graph-dark.svg" />
+
 </picture>
 
 --------
