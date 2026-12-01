@@ -45,9 +45,6 @@ Python • JavaScript • SQL • C++
 ---
 
 
-## 🕹️ Pac-Man Contribution Maze
-
-
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
